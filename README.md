@@ -1,0 +1,1 @@
+Mini portfolio showcasing beginner projects in Python, JavaScript, and Web Development. Includes a word counter script, a simple Telegram bot, and a mini web page with interactive button. All projects are tested and easy to run.
